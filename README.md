@@ -131,7 +131,7 @@ This project is licensed under the MIT License.
 **Asry Ahamed**
 
 - GitHub: [@asryahamed](https://github.com/asryahamed)
-- Email: asry,bsc@gmai.com
+- Email: asry.bsc@gmai.com
 
 ## 🙏 Acknowledgments
 
